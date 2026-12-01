@@ -10204,5 +10204,19 @@
     "start_date_local": "2026-11-26T12:36:44",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 7140.4501953125,
+    "elevation_gain": 0.0,
+    "id": "25243561110",
+    "moving_time": 2709.9609909057617,
+    "name": "\u0411\u0435\u0433 45 150bpm",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "source": "garmin",
+    "start_date_local": "2026-11-30T12:53:16",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
