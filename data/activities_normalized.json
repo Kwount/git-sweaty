@@ -10218,5 +10218,33 @@
     "start_date_local": "2026-11-30T12:53:16",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 1525.0,
+    "elevation_gain": 0.0,
+    "id": "25253274736",
+    "moving_time": 1902.760009765625,
+    "name": "\u041f\u043b\u0430\u0432. \u0432 \u0431\u0430\u0441.",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "source": "garmin",
+    "start_date_local": "2026-12-01T10:07:27",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 61538.96875,
+    "elevation_gain": 0.0,
+    "id": "25265874459",
+    "moving_time": 5237.000016212463,
+    "name": "\u0412\u0435\u043b\u043e\u0442\u0440\u0435\u043d\u0438\u0440\u043e\u0432\u043a\u0430 6x7",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "source": "garmin",
+    "start_date_local": "2026-12-02T11:41:29",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
