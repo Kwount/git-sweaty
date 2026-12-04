@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:59:36.109566+00:00",
+  "generated_at": "2026-12-04T22:17:40.009231+00:00",
   "years": {
     "2023": {
       "Run": {
@@ -4940,6 +4940,15 @@
           "distance": 1525.0,
           "elevation_gain": 0.0,
           "moving_time": 1902.760009765625
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "25287696914"
+          ],
+          "count": 1,
+          "distance": 1200.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1502.4000244140625
         }
       },
       "VirtualRide": {
@@ -6390,6 +6399,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1112.0579833984375
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "25286630022"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1190.2469482421875
         }
       },
       "multi_sport": {

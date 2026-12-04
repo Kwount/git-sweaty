@@ -10260,5 +10260,33 @@
     "start_date_local": "2026-12-03T09:08:31",
     "type": "VirtualRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25286630022",
+    "moving_time": 1190.2469482421875,
+    "name": "\u0421\u0438\u043b\u043e\u0432\u0430\u044f. \u041f\u043e\u043d\u0435\u0434\u0435\u043b\u044c",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "source": "garmin",
+    "start_date_local": "2026-12-04T10:07:17",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 1200.0,
+    "elevation_gain": 0.0,
+    "id": "25287696914",
+    "moving_time": 1502.4000244140625,
+    "name": "\u041f\u043b\u0430\u0432. \u0432 \u0431\u0430\u0441.",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "source": "garmin",
+    "start_date_local": "2026-12-04T11:11:14",
+    "type": "Swim",
+    "year": 2026
   }
 ]
