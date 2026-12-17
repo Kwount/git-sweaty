@@ -6695,6 +6695,15 @@
       "type": "VirtualRide",
       "url": "https://connect.garmin.com/modern/activity/25401076186",
       "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 9,
+      "name": "\u043f\u043e\u0440\u043e\u0433\u043e\u0432\u044b\u0439 4\u044510",
+      "subtype": "VirtualRun",
+      "type": "VirtualRun",
+      "url": "https://connect.garmin.com/modern/activity/25421268457",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -12415,6 +12424,15 @@
           "distance": 13470.4599609375,
           "elevation_gain": 0.0,
           "moving_time": 4493.919982910156
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "25421268457"
+          ],
+          "count": 1,
+          "distance": 11738.2900390625,
+          "elevation_gain": 0.0,
+          "moving_time": 3917.28697347641
         }
       },
       "Walk": {
@@ -13219,7 +13237,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T22:29:07.648702+00:00",
+  "generated_at": "2026-12-17T19:30:10.534576+00:00",
   "other_bucket": "OtherSports",
   "repo": "Kwount/git-sweaty",
   "source": "garmin",
