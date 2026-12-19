@@ -6713,6 +6713,24 @@
       "type": "Swim",
       "url": "https://connect.garmin.com/modern/activity/25431391572",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 10,
+      "name": "\u0431\u0435\u0433 \u043b\u0435\u0433\u043a\u0438\u0439 80",
+      "subtype": "VirtualRun",
+      "type": "VirtualRun",
+      "url": "https://connect.garmin.com/modern/activity/25440499980",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 11,
+      "name": "\u041f\u043b\u0430\u0432. \u0432 \u0431\u0430\u0441.",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://connect.garmin.com/modern/activity/25440882353",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11682,6 +11700,15 @@
           "distance": 1525.0,
           "elevation_gain": 0.0,
           "moving_time": 1820.239990234375
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "25440882353"
+          ],
+          "count": 1,
+          "distance": 1225.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1417.52001953125
         }
       },
       "VirtualRide": {
@@ -12451,6 +12478,15 @@
           "distance": 11738.2900390625,
           "elevation_gain": 0.0,
           "moving_time": 3917.28697347641
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "25440499980"
+          ],
+          "count": 1,
+          "distance": 10879.2900390625,
+          "elevation_gain": 0.0,
+          "moving_time": 3696.550048828125
         }
       },
       "Walk": {
@@ -13255,7 +13291,7 @@
       }
     }
   },
-  "generated_at": "2026-12-18T19:27:51.237517+00:00",
+  "generated_at": "2026-12-19T18:59:24.076629+00:00",
   "other_bucket": "OtherSports",
   "repo": "Kwount/git-sweaty",
   "source": "garmin",
