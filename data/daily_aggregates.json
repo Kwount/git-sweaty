@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:00:35.043480+00:00",
+  "generated_at": "2026-12-21T22:21:14.139910+00:00",
   "years": {
     "2023": {
       "Run": {
@@ -6525,6 +6525,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1007.7139892578125
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "25459563970"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1335.678955078125
         }
       },
       "multi_sport": {

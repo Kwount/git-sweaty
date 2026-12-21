@@ -6731,6 +6731,15 @@
       "type": "Swim",
       "url": "https://connect.garmin.com/modern/activity/25440882353",
       "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 9,
+      "name": "\u0421\u0438\u043b\u043e\u0432\u0430\u044f. \u041f\u043e\u043d\u0435\u0434\u0435\u043b\u044c",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://connect.garmin.com/modern/activity/25459563970",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13258,6 +13267,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1007.7139892578125
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "25459563970"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1335.678955078125
         }
       },
       "multi_sport": {
@@ -13291,7 +13309,7 @@
       }
     }
   },
-  "generated_at": "2026-12-20T19:00:35.052774+00:00",
+  "generated_at": "2026-12-21T22:21:14.153505+00:00",
   "other_bucket": "OtherSports",
   "repo": "Kwount/git-sweaty",
   "source": "garmin",

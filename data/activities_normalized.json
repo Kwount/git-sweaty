@@ -10470,5 +10470,19 @@
     "start_date_local": "2026-12-19T11:41:38",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25459563970",
+    "moving_time": 1335.678955078125,
+    "name": "\u0421\u0438\u043b\u043e\u0432\u0430\u044f. \u041f\u043e\u043d\u0435\u0434\u0435\u043b\u044c",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "source": "garmin",
+    "start_date_local": "2026-12-21T09:07:38",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
