@@ -10484,5 +10484,19 @@
     "start_date_local": "2026-12-21T09:07:38",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 5300.0,
+    "elevation_gain": 0.0,
+    "id": "25528622755",
+    "moving_time": 2037.5379943847656,
+    "name": "\u0411\u0435\u0433 45 150bpm",
+    "raw_activity_type": "VirtualRun",
+    "raw_type": "VirtualRun",
+    "source": "garmin",
+    "start_date_local": "2026-12-28T09:09:27",
+    "type": "VirtualRun",
+    "year": 2026
   }
 ]
