@@ -10512,5 +10512,19 @@
     "start_date_local": "2026-12-31T09:45:52",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 40018.62109375,
+    "elevation_gain": 0.0,
+    "id": "25575115349",
+    "moving_time": 3637.5499877929688,
+    "name": "\u0412\u0435\u043b\u043e \u043b\u0451\u0433\u043a\u0438\u0439 60'",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "source": "garmin",
+    "start_date_local": "2027-01-01T13:19:10",
+    "type": "VirtualRide",
+    "year": 2027
   }
 ]
